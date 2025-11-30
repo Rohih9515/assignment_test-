@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clove Dental — Root Canal Treatment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-stats">
+    <img src="stats.png" alt="stats" />
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">clove:)</span>
+        <small>DENTAL</small>
+      </div>
+      <div class="header-actions">
+        <button class="btn primary">Book Appointment</button>
+        <div class="phone">985-6589-510</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img src="hero.png" alt="dentist" class="hero-bg" />
+      <div class="hero-overlay">
+        <div class="hero-text">
+          <h1>Painless Root Canal Treatment in Delhi</h1>
+          <p>Expert RCT. Zero Pain. Right Here in Delhi.</p>
+          <button class="btn primary">Book Appointment</button>
+        </div>
+
+        <form class="lead-form" id="leadForm">
+          <h3>Get Expert Dental Guidance in Delhi</h3>
+          <p class="muted">Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+
+          <input type="text" id="name" placeholder="Name" required />
+          <input type="tel" id="mobile" placeholder="Mobile Number" required pattern="[0-9\s+-]{7,}" />
+
+          <div class="captcha-row">
+            <input type="text" id="captcha" placeholder="Captcha" />
+            <div class="captcha-box" id="captchaBox">1514</div>
+          </div>
+
+          <label class="checkbox">
+            <input type="checkbox" id="agree" /> 
+            I agree to CLOVE Dental's <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.
+          </label>
+
+          <button class="btn orange" type="submit">Book a Free Consultation</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="services container">
+      <h2>Types of Root Canal Treatments</h2>
+      <p class="muted">In a root canal, the dentist removes infected pulp, cleans the tooth, and fills it with special material.</p>
+
+      <div class="cards">
+        <article class="card">
+          <img src="tooth.png" alt="root canal" />
+          <div class="card-body">
+            <h3>Root Canal Treatment</h3>
+            <p>Ideal for infected or damaged tooth</p>
+            <ul>
+              <li>Root Canal Treatment</li>
+              <li>Split RCT</li>
+              <li>Split RCT with rubber dam</li>
+              <li>Split RCT with laser</li>
+            </ul>
+            <p class="price">Starting Price <strong>₹19,999</strong></p>
+            <button class="btn outline">Get Free Consultation</button>
+          </div>
+        </article>
+
+        <article class="card highlighted">
+          <img src="tooth.png" alt="re-root canal" />
+          <div class="card-body">
+            <h3>Re-Root Canal Treatment</h3>
+            <p>Ideal for issues that persist or recur after an initial root canal treatment</p>
+            <ul>
+              <li>Re-RCT with rubber dam</li>
+              <li>Re-RCT laser specialist</li>
+              <li>e-RCT with retrieval of old RCT filling</li>
+            </ul>
+            <p class="price">Starting Price <strong>₹19,999</strong></p>
+            <button class="btn outline">Get Free Consultation</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- NEW: Appointment Banner (full-width) -->
+    <section class="appointment-banner">
+      <div class="container appointment-inner">
+        <h2 class="appointment-title">Book an Appointment With Clove Dentist in Delhi</h2>
+
+        <form id="appointmentForm" class="appointment-form" aria-label="Book appointment">
+          <div class="form-row">
+            <input type="text" id="apt_name" name="apt_name" placeholder="Name" />
+          </div>
+
+          <div class="form-row">
+            <input type="tel" id="apt_phone" name="apt_phone" placeholder="Phone" />
+          </div>
+
+          <div class="form-row captcha-field">
+            <input type="text" id="apt_captcha" name="apt_captcha" placeholder="Captcha" />
+            <div class="captcha-box right" id="aptCaptchaBox">1514</div>
+          </div>
+
+          <div class="appointment-bottom">
+            <label class="appointment-checkbox">
+              <input type="checkbox" id="apt_agree" />
+              I agree to CLOVE Dental's <a href="#">Terms</a> and <a href="#">Privacy Policy</a> and consent to contact via phone, email, or SMS.
+            </label>
+
+            <button class="btn orange appointment-submit" type="submit">Book Free Consultation</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Membership / Anniversary section (previously added) -->
+    <section class="membership-section container">
+      <div class="membership-wrapper">
+
+        <div class="consult-box">
+          <h2>Expert Guidance for Healthy Smiles</h2>
+          <p class="muted">Book your free consultation today and take the first step towards healthy, beautiful teeth.</p>
+
+          <form class="consult-form">
+            <input type="text" placeholder="Name" />
+            <input type="tel" placeholder="Mobile Number" />
+
+            <label class="checkbox">
+              <input type="checkbox" />
+              I agree to CLOVE Dental's <a href="#">Terms</a> and <a href="#">Privacy Policy</a>.
+            </label>
+
+            <button class="btn orange">Book a Free Consultation</button>
+          </form>
+        </div>
+
+        <div class="anniversary-box">
+          <p class="tag">Creating Dental Awareness :)</p>
+          <h2>CLOVE DENTAL TURNS 14</h2>
+          <p class="muted">Special thanks to our 30 lakh valued customers</p>
+
+          <div class="plan-card">
+            <h3>Dental Membership Plan</h3>
+            <p class="price-big">Only at <strong>₹399/-</strong></p>
+            <p class="muted small">Dental health is gateway to overall health</p>
+            <p class="benefit">Member’s benefit<br><strong>₹5,000/-</strong> in dental treatments</p>
+          </div>
+
+          <img class="anniv-girl" src="header.png" alt="Offer" />
+        </div>
+
+        <div class="buy-box">
+          <h3>Dental Health Plan–Anniversary Plan</h3>
+
+          <ul class="benefit-list">
+            <li>₹1,700 treatment voucher redeemable against any dental procedure.</li>
+            <li>₹1,000 additional voucher for any treatment.</li>
+            <li>Unlimited dental consultations and 2D X-rays for an entire year.</li>
+          </ul>
+
+          <p class="special-offer">Special Offer</p>
+          <p class="price-cut"><span class="old">₹5100</span> <span class="new">₹399</span></p>
+
+          <button class="btn orange buy-btn">Buy Now</button>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Clove Dental — All rights reserved.</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
